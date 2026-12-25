@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yvonne Ma &mdash; Medical Illustration</title>
+<meta name="description" content="Portfolio of Yvonne Ma, medical illustrator based in Toronto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-name" href="index.html">Yvonne Ma</a>
+  <nav class="nav-links">
+    <a href="index.html#work">Work</a>
+    <a href="about/index.html">About</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="banner">
+    <img src="images/banner.jpg" alt="" width="2000" height="600">
+  </section>
+
+  <section class="intro">
+    <h1 class="intro-name">Yvonne Ma</h1>
+    <p class="intro-line">Medical illustrator based in Toronto. I work on molecular
+    visualization and surgical illustration, translating research and direct observation
+    into images that a reader can actually follow.</p>
+  </section>
+
+  <section class="section" id="work">
+    <div class="section-head">
+      <span class="mono eyebrow">Selected work</span>
+      <span class="rule"></span>
+    </div>
+    <div class="grid">
+    <a class="card" href="work/reprogrammed-to-fight-cancer/index.html">
+      <span class="card-media">
+        <img src="images/reprogrammed-to-fight-cancer/cover.jpg" alt="Reprogrammed to Fight Cancer" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">Reprogrammed to Fight Cancer</span>
+          <span class="card-kind mono">Molecular visualization</span>
+        </span>
+      </span>
+    </a>
+    <a class="card" href="work/facial-reanimation-nerve-transfer/index.html">
+      <span class="card-media">
+        <img src="images/facial-reanimation-nerve-transfer/cover.jpg" alt="Facial Reanimation Nerve Transfer" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">Facial Reanimation Nerve Transfer</span>
+          <span class="card-kind mono">Surgical illustration</span>
+        </span>
+      </span>
+    </a>
+    <a class="card" href="work/the-skeleton-flower/index.html">
+      <span class="card-media">
+        <img src="images/the-skeleton-flower/cover.jpg" alt="The Skeleton Flower" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">The Skeleton Flower</span>
+          <span class="card-kind mono">Science communication</span>
+        </span>
+      </span>
+    </a>
+    <a class="card" href="work/into-the-liver/index.html">
+      <span class="card-media">
+        <img src="images/into-the-liver/cover.jpg" alt="Into the Liver" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">Into the Liver</span>
+          <span class="card-kind mono">Anatomical visualization</span>
+        </span>
+      </span>
+    </a>
+    <a class="card" href="work/from-soil-to-storage/index.html">
+      <span class="card-media">
+        <img src="images/from-soil-to-storage/cover.jpg" alt="From Soil to Storage" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">From Soil to Storage</span>
+          <span class="card-kind mono">Information design</span>
+        </span>
+      </span>
+    </a>
+    <a class="card" href="work/the-posterior-chest-wall/index.html">
+      <span class="card-media">
+        <img src="images/the-posterior-chest-wall/cover.jpg" alt="The Posterior Chest Wall" loading="lazy" width="1200" height="900">
+        <span class="card-veil"></span>
+        <span class="card-label">
+          <span class="card-rule"></span>
+          <span class="card-title">The Posterior Chest Wall</span>
+          <span class="card-kind mono">Anatomical illustration</span>
+        </span>
+      </span>
+    </a>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="foot-rule"></div>
+  <div class="foot-row">
+    <span class="mono">Yvonne Ma &middot; Medical illustrator, Toronto</span>
+    <span class="mono"><a class="mailto" data-user="yvonnema233" data-domain="gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/yifengma/">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.mailto').forEach(function(a){
+  var addr = a.dataset.user + String.fromCharCode(64) + a.dataset.domain;
+  a.href = 'mailto:' + addr;
+  if (a.dataset.show === 'true') a.textContent = addr;
+});
+</script>
+</body>
+</html>

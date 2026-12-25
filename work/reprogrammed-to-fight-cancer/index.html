@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reprogrammed to Fight Cancer &mdash; Yvonne Ma</title>
+<meta name="description" content="Reprogrammed to Fight Cancer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-name" href="../../index.html">Yvonne Ma</a>
+  <nav class="nav-links">
+    <a href="../../index.html#work">Work</a>
+    <a href="../../about/index.html">About</a>
+  </nav>
+</header>
+
+<main id="main" class="page">
+  <a class="back mono" href="../../index.html#work">&larr; Work</a>
+
+  <header class="p-head">
+    <h1 class="p-title">Reprogrammed to Fight Cancer</h1>
+    <span class="mono t-year">2026</span>
+  </header>
+
+  <dl class="meta meta-grid">
+      <dt class="mono">Year</dt>
+      <dd>2026</dd>
+      <dt class="mono">Audience</dt>
+      <dd>Science magazine readers</dd>
+      <dt class="mono">Format</dt>
+      <dd>Science magazine spread</dd>
+      <dt class="mono">Client</dt>
+      <dd>Derek Ng, University of Toronto</dd>
+      <dt class="mono">Tools</dt>
+      <dd>Procreate, ChimeraX, VMD, Autodesk Maya, Adobe Illustrator, Adobe Photoshop</dd>
+      <dt class="mono">Databases</dt>
+      <dd>RCSB PDB, UniProt, AlphaFold EBI, Swiss-Model</dd>
+  </dl>
+
+  <div class="prose">
+    <p>Reprogrammed to Fight Cancer is an editorial spread visualizing a fourth-generation CAR-T cell engaging a CD19-expressing cancer cell. No single experimental structure exists for a complete fourth-generation CAR, so I sourced each domain separately: the single-chain variable fragment (scFv), the hinge, the transmembrane domain, two costimulatory domains (CM1 and CM2), and the CD3-zeta signalling domain. Solved structures provided some of these; AlphaFold predictions filled in the rest. I then positioned each domain by hand until the assembled construct matched the architecture described in the literature, and modelled the junction regions to bridge them into one continuous molecule.</p>
+    <p>The colour is a deliberate exaggeration. A real CAR is not multicoloured. Giving each domain its own hue is a decision made for the reader, so that six components which would otherwise read as a single continuous surface stay individually legible, and so their order along the construct stays visible at a glance. Everything else follows the published structure.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="mono eyebrow">Process</span>
+      <span class="rule"></span>
+    </div>
+    <div class="steps">
+    <div class="step">
+      <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-01.jpg" alt="" loading="lazy"></div>
+      <div class="step-note">
+        <span class="mono step-num">01</span>
+        <p>Before modelling anything, I read the literature on fourth-generation CAR domain architecture and drew a 2D schematic mapping every structural component. The schematic doubled as a build plan, with each domain annotated with the database it would come from and the software needed to process it.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-02.png" alt="" loading="lazy"></div>
+      <div class="step-note">
+        <span class="mono step-num">02</span>
+        <p>I edited the raw PDB files directly in Sublime Text, stripping REMARK, SEQRES, and HETATM lines so only the atomic coordinates I needed remained. Database structures arrive full of crystallography artefacts that would otherwise render as noise.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-03.jpg" alt="" loading="lazy"></div>
+      <div class="step-note">
+        <span class="mono step-num">03</span>
+        <p>I rendered each processed domain as a 3D surface model and brought them into Maya to check them against one another. Domains sourced from different experiments come in at different scales, so every component had to be verified for proportional accuracy before assembly.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-04.jpg" alt="" loading="lazy"></div>
+      <div class="step-note">
+        <span class="mono step-num">04</span>
+        <p>With no complete reference structure to follow, I positioned each domain in ChimeraX myself, working from extracellular to intracellular and adjusting orientation until the assembled construct matched the architecture described in the literature. Once the arrangement was settled, I used Swiss-Model to build the junction regions bridging the domains.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-05.jpg" alt="" loading="lazy"></div>
+      <div class="step-note">
+        <span class="mono step-num">05</span>
+        <p>I modelled the T cell membrane and the cancer cell membrane in Maya and built the lighting around the interface where the two cells meet, so the molecular interaction reads as the focal point of the scene.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="mono eyebrow">Finished work</span>
+      <span class="rule"></span>
+    </div>
+    <div class="final-note prose"><p>I composed the rendered output in Illustrator, adding scientific labels, annotations, and editorial text. The layout carries two levels at once: the molecular detail of the CAR construct, and the wider clinical narrative of how CAR-T therapy works.</p></div>
+    <div class="book">
+      <figure class="final-fig">
+        <a class="final-link" href="../../images/reprogrammed-to-fight-cancer/final-01.jpg" target="_blank" rel="noopener">
+          <img src="../../images/reprogrammed-to-fight-cancer/final-01.jpg" alt="Reprogrammed to Fight Cancer" loading="lazy">
+        </a>
+      </figure>
+    </div>
+    <p class="viewnote mono">Click the image to open it at full size</p>
+  </section>
+
+  <nav class="pager">
+    <a href="../the-posterior-chest-wall/index.html"><span class="mono">Previous</span><span class="pager-t">The Posterior Chest Wall</span></a>
+    <a class="pager-next" href="../facial-reanimation-nerve-transfer/index.html"><span class="mono">Next</span><span class="pager-t">Facial Reanimation Nerve Transfer</span></a>
+  </nav>
+</main>
+
+<footer class="foot">
+  <div class="foot-rule"></div>
+  <div class="foot-row">
+    <span class="mono">Yvonne Ma &middot; Medical illustrator, Toronto</span>
+    <span class="mono"><a class="mailto" data-user="yvonnema233" data-domain="gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/yifengma/">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.mailto').forEach(function(a){
+  var addr = a.dataset.user + String.fromCharCode(64) + a.dataset.domain;
+  a.href = 'mailto:' + addr;
+  if (a.dataset.show === 'true') a.textContent = addr;
+});
+</script>
+</body>
+</html>

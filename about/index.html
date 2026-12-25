@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &mdash; Yvonne Ma</title>
+<meta name="description" content="About Yvonne Ma, medical illustrator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-name" href="../index.html">Yvonne Ma</a>
+  <nav class="nav-links">
+    <a href="../index.html#work">Work</a>
+    <a href="../about/index.html">About</a>
+  </nav>
+</header>
+
+<main id="main" class="page">
+  <div class="about-wrap">
+    <p class="hello">Hello, I'm Yvonne.</p>
+    <div class="prose">
+    <p>I'm a medical illustrator based in Toronto, currently completing the Master of Science in Biomedical Communications at the University of Toronto. Before this I studied Entertainment Art at ArtCenter College of Design, where I trained in figure construction, form, and visual storytelling. That foundation still shapes how I approach scientific subjects: an accurate image that a reader cannot follow has not done its job.</p>
+    <p>My work spans molecular visualization and surgical illustration. Recent projects include a fourth-generation CAR-T construct assembled from individually sourced protein domains, and a nine-page procedural series drawn from three days of observation in the operating room. I'm drawn to subjects where the visual problem and the scientific problem turn out to be the same problem, where deciding what to draw requires understanding what actually matters.</p>
+    <p>I'm currently available for freelance and commission work.</p>
+    </div>
+    <div class="contact">
+      <span class="rule"></span>
+      <dl class="meta">
+        <dt class="mono">Email</dt>
+        <dd><a class="mailto" data-user="yvonnema233" data-domain="gmail.com" data-show="true">Email me</a></dd>
+        <dt class="mono">LinkedIn</dt>
+        <dd><a href="https://www.linkedin.com/in/yifengma/">linkedin.com/in/yifengma</a></dd>
+      </dl>
+    </div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="foot-rule"></div>
+  <div class="foot-row">
+    <span class="mono">Yvonne Ma &middot; Medical illustrator, Toronto</span>
+    <span class="mono"><a class="mailto" data-user="yvonnema233" data-domain="gmail.com">Email</a> &nbsp; <a href="https://www.linkedin.com/in/yifengma/">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.mailto').forEach(function(a){
+  var addr = a.dataset.user + String.fromCharCode(64) + a.dataset.domain;
+  a.href = 'mailto:' + addr;
+  if (a.dataset.show === 'true') a.textContent = addr;
+});
+</script>
+</body>
+</html>
