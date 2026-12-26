@@ -249,6 +249,9 @@ textarea:focus-visible,.card:focus-visible{
   gap:clamp(1.5rem,4vw,3.25rem);
   align-items:center;
 }
+/* Reversed rows swap the column widths too, so the image column
+   stays the wide one whichever side it sits on. */
+.step:nth-child(even){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
 .step:nth-child(even) .step-note{order:2}
 .step:nth-child(even) .step-media{order:1}
 .step-media img{
