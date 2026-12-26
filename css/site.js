@@ -7,6 +7,38 @@
     if (a.dataset.show === 'true') a.textContent = addr;
   });
 
+
+  // Reveal blocks as they scroll into view.
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('no-reveal');
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+    // Anything already on screen at load shows straight away.
+    requestAnimationFrame(function () {
+      reveals.forEach(function (el) {
+        if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('is-in');
+      });
+    });
+  }
+
+  // Process images: fall back to the other common extension if one 404s.
+  document.querySelectorAll('.step-media img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      if (img.dataset.tried) return;
+      img.dataset.tried = '1';
+      img.src = /\.png$/i.test(img.src)
+        ? img.src.replace(/\.png$/i, '.jpg')
+        : img.src.replace(/\.jpe?g$/i, '.png');
+    });
+  });
+
   var form = document.getElementById('cform');
   if (!form) return;
   var status = document.getElementById('fstatus');
