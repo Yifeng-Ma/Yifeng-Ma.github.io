@@ -526,12 +526,19 @@ textarea:focus-visible,.card:focus-visible{
   grid-template-columns:minmax(0,1fr);
   gap:clamp(1rem,2vw,1.5rem);
   align-items:start;
+  justify-items:center;
 }
 .steps-stack .step .step-note{order:1}
 .steps-stack .step .step-media{order:2}
-.steps-stack .step-note p{max-width:62ch}
+/* One centred column: text runs its full width, image matches it.
+   760px is the width the image gets in the side-by-side layout. */
+.steps-stack .step-note,
+.steps-stack .step-media{
+  width:100%;max-width:760px;
+}
+.steps-stack .step-note p{max-width:none}
 .steps-stack .step-media img{
-  width:100%;max-width:1100px;max-height:none;
+  width:100%;max-width:none;max-height:none;
 }
 
 /* ---------- back to top ---------- */
