@@ -511,6 +511,29 @@ textarea:focus-visible,.card:focus-visible{
 }
 .det-none{padding:.9rem 0 0;font-size:.9375rem}
 
+
+/* ---------- panel subtitle ---------- */
+.panel-sub{
+  margin:0 0 .5rem;
+  font-size:1rem;line-height:1.4;
+  color:var(--ink-soft);
+}
+
+/* ---------- stacked process variant ---------- */
+.steps-stack{gap:clamp(2.5rem,5vw,4rem)}
+.steps-stack .step,
+.steps-stack .step:nth-child(even){
+  grid-template-columns:minmax(0,1fr);
+  gap:clamp(1rem,2vw,1.5rem);
+  align-items:start;
+}
+.steps-stack .step .step-note{order:1}
+.steps-stack .step .step-media{order:2}
+.steps-stack .step-note p{max-width:62ch}
+.steps-stack .step-media img{
+  width:100%;max-width:1100px;max-height:none;
+}
+
 /* ---------- back to top ---------- */
 .totop-wrap{padding:0 var(--pad) clamp(2rem,4vw,3rem)}
 .totop{
