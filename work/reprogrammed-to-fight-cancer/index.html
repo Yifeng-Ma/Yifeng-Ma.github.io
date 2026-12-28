@@ -29,9 +29,9 @@
   <section class="p-top reveal">
     <div class="p-media">
       <div class="book">
-        <a class="plate-link" href="../../images/reprogrammed-to-fight-cancer/final-01.jpg" target="_blank" rel="noopener">
-          <img src="../../images/reprogrammed-to-fight-cancer/final-01.jpg" alt="Reprogrammed to Fight Cancer" loading="lazy">
-        </a>
+        <span class="plate-link" role="button" tabindex="0">
+          <img src="../../images/reprogrammed-to-fight-cancer/final-01.jpg" alt="Reprogrammed to Fight Cancer" loading="lazy" draggable="false">
+        </span>
       </div>
       <p class="viewnote mono">Click to enlarge</p>
     </div>
@@ -40,7 +40,7 @@
       
       <span class="mono panel-year">2026</span>
       <div class="panel-text">
-        <p>Reprogrammed to Fight Cancer is an editorial spread visualizing a fourth-generation CAR-T cell engaging a CD19-expressing cancer cell. No single experimental structure exists for the complete CAR, so I sourced its six domains separately, from the scFv to CD3-zeta, using solved structures where available and AlphaFold predictions elsewhere. I then positioned each by hand to match the architecture described in the literature, and modelled the junctions to form one continuous molecule.</p>
+        <p>Reprogrammed to Fight Cancer is an editorial spread showing a fourth-generation CAR-T cell engaging a CD19-expressing cancer cell. No single experimental structure exists for a complete fourth-generation CAR, so I sourced the six domains separately, from the scFv through to CD3-zeta, using solved structures from RCSB PDB where they existed and AlphaFold predictions where they did not. I positioned each domain by hand to match the architecture described in the literature, then used Swiss-Model to build the junctions between them into one continuous molecule.</p>
       </div>
       <div class="panel-meta">
         <details>
@@ -77,41 +77,41 @@
         <div class="step-note">
           <span class="mono step-num">01</span>
           <h3 class="step-title">Research</h3>
-          <p>Before modelling anything, I read the literature on fourth-generation CAR domain architecture. My main source was a 2025 review by Alsaieedi and Zaher in Frontiers in Immunology, which traces how CAR-T cell design has evolved from its first concept to next-generation platforms. Working from it, I drew a 2D schematic mapping every structural component. The schematic doubled as a build plan, with each domain annotated with the database it would come from and the software needed to process it.</p>
+          <p>I read the literature on fourth-generation CAR architecture, mainly a 2025 review by Alsaieedi and Zaher in Frontiers in Immunology that traces how CAR-T design has changed across five generations. From that I drew a 2D schematic of every structural component. I annotated each domain with the database it would come from and the software I would need to process it, so the schematic doubled as a build plan.</p>
         </div>
-        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-01.jpg" alt="" loading="lazy"></div>
+        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-01.jpg" alt="" loading="lazy" draggable="false"></div>
       </div>
       <div class="step reveal">
         <div class="step-note">
           <span class="mono step-num">02</span>
           <h3 class="step-title">Thumbnails</h3>
-          <p>This spread had to tell three stories at once: how a CAR-T cell engages a cancer cell, how the therapy is made, and how CARs evolved over five generations. I sketched four layouts to find out how they could read as one. In the first three, the generations sat in their own strip or timeline, cut off from the main scene, so the page felt like two separate illustrations. I continued with the fourth, where the generations fan out around the cancer cell. The fourth-generation CAR takes its place in that sequence, but at full scale, as the hero image. The reader follows the evolution and arrives at the main interaction in a single movement.</p>
+          <p>The spread had to carry three things at once: how a CAR-T cell engages a cancer cell, how the therapy is made, and how CARs evolved across five generations. I sketched four layouts. In the first three the generations sat in a separate strip or timeline, which made the page read as two unrelated illustrations. The fourth fanned the generations around the cancer cell with the fourth-generation CAR at full scale, so the evolution and the main interaction sit in one view. I took that one forward.</p>
         </div>
-        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-02.png" alt="" loading="lazy"></div>
+        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-02.png" alt="" loading="lazy" draggable="false"></div>
       </div>
       <div class="step reveal">
         <div class="step-note">
           <span class="mono step-num">03</span>
           <h3 class="step-title">Colour</h3>
-          <p>A CAR is made of many small components, and in a single colour they would merge into one unreadable shape. I chose a multicolour palette so that each part could be identified at a glance. The risk was that so many colours would compete across the spread, so I kept the supporting diagrams mostly grey and saved the strongest colours for the main molecule. Blocking this in at the sketch stage let me test whether the focal point held before I committed to 3D.</p>
+          <p>A CAR is built from many small components, and in one colour they merge into a single unreadable shape. I gave each domain its own hue so the parts could be told apart. To stop the page becoming noisy I kept the supporting diagrams mostly grey and saved the strongest colours for the main molecule. Blocking this in at the sketch stage let me check that the focal point held before committing to 3D.</p>
         </div>
-        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-03.jpg" alt="" loading="lazy"></div>
+        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-03.jpg" alt="" loading="lazy" draggable="false"></div>
       </div>
       <div class="step reveal">
         <div class="step-note">
           <span class="mono step-num">04</span>
           <h3 class="step-title">Molecular modelling</h3>
-          <p>I couldn't find a single structure covering the complete CAR, so I had to build one. I selected the sequence for each region (scFv, hinge, transmembrane domain, CD28 and CD3ζ) and organized them in one file, in order from the outside of the cell to the inside. I modelled the main components separately, along with the CD19 target and the cytokine IL-12, which let me understand the shape of each part before dealing with the whole. I then used Swiss-Model to connect the regions into one continuous chain, using the architecture described in the literature as my guide. The result is an informed reconstruction rather than an experimentally solved structure.</p>
+          <p>I could not find a single structure covering the complete CAR, so I built one. I selected the sequence for each region, including the scFv, hinge, transmembrane domain, CD28 and CD3-zeta, and organised them in one file from the outside of the cell inwards. I modelled the main components separately along with the CD19 target and the cytokine IL-12, then used Swiss-Model to connect the regions into a continuous chain following the architecture described in the literature. The result is an informed reconstruction rather than an experimentally solved structure.</p>
         </div>
-        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-04.jpg" alt="" loading="lazy"></div>
+        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-04.jpg" alt="" loading="lazy" draggable="false"></div>
       </div>
       <div class="step reveal">
         <div class="step-note">
           <span class="mono step-num">05</span>
           <h3 class="step-title">Lighting and final composition</h3>
-          <p>I brought the molecule into Maya and built the two cell membranes around it. The membranes are dense with lipids and could easily overpower a thin protein chain, so I focused the lighting on the point where the two cells meet. Bright edges separate the CAR from the background, while the membranes fall into softer focus. I adjusted the colour in Photoshop to keep each domain distinct, then assembled the final spread in Illustrator, where the render, diagrams and text came together.</p>
+          <p>I brought the molecule into Maya and built the two cell membranes around it. The membranes are dense with lipids and could easily overpower a thin protein chain, so I lit the point where the two cells meet and let the membranes fall into softer focus. I adjusted the colour in Photoshop to keep the domains distinct, then assembled the spread in Illustrator with the render, diagrams and text.</p>
         </div>
-        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-05.jpg" alt="" loading="lazy"></div>
+        <div class="step-media"><img src="../../images/reprogrammed-to-fight-cancer/process-05.jpg" alt="" loading="lazy" draggable="false"></div>
       </div>
     </div>
   </section>

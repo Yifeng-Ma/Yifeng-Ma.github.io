@@ -39,6 +39,64 @@
     });
   });
 
+
+  // --- Image protection: friction only, not real protection ---
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
+  document.addEventListener('dragstart', function (e) {
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
+
+  // --- Lightbox: enlarge without exposing a direct file URL ---
+  var triggers = document.querySelectorAll('.plate-link');
+  if (triggers.length) {
+    var box = document.createElement('div');
+    box.className = 'lbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.innerHTML =
+      '<button class="lbox-close" type="button" aria-label="Close">&times;</button>' +
+      '<img alt="" draggable="false">';
+    document.body.appendChild(box);
+    var bimg = box.querySelector('img');
+    var opener = null;
+
+    function openBox(src, alt) {
+      bimg.src = src;
+      bimg.alt = alt || '';
+      box.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      box.querySelector('.lbox-close').focus();
+    }
+    function closeBox() {
+      box.classList.remove('is-open');
+      document.body.style.overflow = '';
+      bimg.src = '';
+      if (opener) opener.focus();
+    }
+
+    triggers.forEach(function (el) {
+      function go() {
+        var im = el.querySelector('img');
+        if (!im) return;
+        opener = el;
+        openBox(im.currentSrc || im.src, im.alt);
+      }
+      el.addEventListener('click', go);
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+
+    box.addEventListener('click', function (e) {
+      if (e.target === box || e.target.classList.contains('lbox-close')) closeBox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && box.classList.contains('is-open')) closeBox();
+    });
+  }
+
   var form = document.getElementById('cform');
   if (!form) return;
   var status = document.getElementById('fstatus');
