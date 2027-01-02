@@ -42,7 +42,8 @@
 
   // --- Image protection: friction only, not real protection ---
   document.addEventListener('contextmenu', function (e) {
-    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+    var n = e.target && e.target.tagName;
+    if (n === 'IMG' || n === 'VIDEO') e.preventDefault();
   });
   document.addEventListener('dragstart', function (e) {
     if (e.target && e.target.tagName === 'IMG') e.preventDefault();

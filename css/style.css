@@ -258,6 +258,7 @@ textarea:focus-visible,.card:focus-visible{
   display:block;width:100%;height:auto;
   max-height:58vh;object-fit:contain;
 }
+.step-media .plate-link{display:block;width:100%}
 .step-num{display:block;color:var(--ink-faint);margin-bottom:.5rem}
 .step-title{
   margin:0 0 .7rem;font-family:var(--display);
@@ -431,6 +432,23 @@ textarea:focus-visible,.card:focus-visible{
 }
 .lbox-close:hover{border-color:#fff;background:rgba(255,255,255,.12)}
 
+
+/* ---------- video ---------- */
+.book-video{display:block}
+.p-video{
+  display:block;width:100%;height:auto;
+  max-height:76vh;
+  background:#15151a;border-radius:4px;
+}
+
+/* ---------- two images in one step ---------- */
+.step-media-pair{
+  display:flex;gap:clamp(.5rem,1.2vw,.9rem);
+  align-items:flex-start;
+}
+.step-media-pair .plate-link{flex:1 1 0;min-width:0}
+.step-media-pair img{width:100%}
+
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -581,6 +599,8 @@ textarea:focus-visible,.card:focus-visible{
   .p-media .book img{max-height:62vh}
 }
 @media (max-width:760px){
+  .step-media-pair{flex-direction:column}
+  .p-video{max-height:none}
   .step{grid-template-columns:1fr;gap:1.1rem}
   .step:nth-child(even) .step-note{order:1}
   .step:nth-child(even) .step-media{order:2}
